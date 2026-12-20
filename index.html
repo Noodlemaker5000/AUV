@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ICAUV · Autonomous Underwater Vehicles</title>
+  <meta name="description" content="A small team of Imperial engineering students building autonomous underwater vehicles for the monitoring and maintenance of underwater infrastructure.">
+  <meta property="og:title" content="ICAUV · Autonomous Underwater Vehicles">
+  <meta property="og:description" content="Autonomous robots for the infrastructure beneath the waves.">
+  <meta property="og:image" content="assets/img/auv1-bench.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a2540'/><path d='M12 34c6-8 34-8 40 0-6 8-34 8-40 0z' fill='%234cc9f0'/><circle cx='44' cy='34' r='3' fill='%230a2540'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="ICAUV home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14"/><path d="M12 34c6-8 34-8 40 0-6 8-34 8-40 0z"/><circle cx="44" cy="34" r="3"/></svg>
+        ICAUV
+      </a>
+      <nav class="links">
+        <a href="#who">Who we are</a>
+        <a href="#focus">Focus</a>
+        <a href="#stack">Stack</a>
+        <a href="#now">Now</a>
+        <a href="#partners">Partners</a>
+      </nav>
+      <a class="btn btn-sm" href="#contact">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <img class="hero-bg" src="assets/img/auv1-bench.jpg" alt="">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-content">
+        <p class="eyebrow reveal">Autonomous underwater vehicles · London</p>
+        <h1 class="reveal">Autonomous robots for the infrastructure beneath the waves.</h1>
+        <p class="lead reveal">We design and build low-cost underwater vehicles to inspect and maintain subsea infrastructure, serve as an open platform for hardware and software research, and work together as swarms.</p>
+        <div class="actions reveal">
+          <a class="btn" href="#stack">Explore the stack</a>
+          <a class="btn btn-ghost" href="https://github.com/ICAUV/auv1-software">View our code ↗</a>
+        </div>
+      </div>
+      <div class="hero-stats wrap">
+        <div class="stat"><span>2026</span>Founded</div>
+        <div class="stat"><span>AUV1</span>In build</div>
+        <div class="stat"><span>6-DOF</span>Simulator</div>
+        <div class="stat"><span>Open</span>Software stack</div>
+      </div>
+    </section>
+
+    <!-- WHO WE ARE -->
+    <section id="who" class="section">
+      <div class="wrap split">
+        <div class="reveal">
+          <p class="kicker">Who we are</p>
+          <h2>A small team of students building from first principles.</h2>
+          <p>We are engineering students at Imperial College London working across mechanical design, power and propulsion, electronics, software and autonomy. Every part of our first vehicle, AUV1, has been designed, printed, wired and assembled by the team.</p>
+          <p>Marine robotics is almost absent from UK engineering degrees, despite how much of our energy and data now runs under the sea. We started ICAUV to change that, and to build technology that matters offshore.</p>
+          <ul class="ticks">
+            <li>Five specialist engineering streams, one vehicle</li>
+            <li>Weekly engineering cycles with versioned design reviews</li>
+            <li>Full software stack and simulator published in the open</li>
+          </ul>
+        </div>
+        <div class="collage reveal">
+          <img class="c1" src="assets/img/team.jpg" alt="The ICAUV team at Imperial College London" loading="lazy">
+          <img class="c2" src="assets/img/stall-banner.jpg" alt="The team showing AUV1 at the ICAUV stand" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT WE'RE BUILDING TOWARDS -->
+    <section id="focus" class="section deep">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">What we're building towards</p>
+          <h2>One low-cost platform. Many missions.</h2>
+          <p class="sub">Subsea infrastructure is critical, ageing and hard to reach, and today it's mostly inspected by divers or tethered ROVs launched from expensive crewed vessels. We're building small, affordable vehicles that can take on that work, double as an open platform for research, and scale up into cooperating swarms.</p>
+        </div>
+
+        <figure class="swarm reveal">
+          <canvas id="swarm" aria-label="Animation of a swarm of small underwater vehicles moving together above a seabed pipeline and sharing data" role="img"></canvas>
+          <figcaption>
+            <span class="live"><i></i>Swarm autonomy</span>
+            Several vehicles sharing data to survey more ground, faster than any one vehicle could.
+          </figcaption>
+        </figure>
+
+        <div class="cards four">
+          <article class="card reveal">
+            <div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>Inspect &amp; maintain</h3>
+            <p>Survey cables, pipelines and foundations on a schedule, flag corrosion, scour and damage early, and work towards light intervention by the vehicle itself.</p>
+          </article>
+          <article class="card reveal">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/></svg></div>
+            <h3>Research platform</h3>
+            <p>Modular sealed canisters and an open software stack make AUV1 a testbed: swap in new sensors, thrusters or autonomy code and get real data back.</p>
+          </article>
+          <article class="card reveal">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 6.5c-.8-1.5-2.7-2.5-5-2.5-2.8 0-5 1.5-5 3.7 0 5 10 2.6 10 7.6 0 2.2-2.2 3.7-5 3.7-2.3 0-4.3-1-5-2.6"/></svg></div>
+            <h3>Lower cost</h3>
+            <p>3D-printed structure, off-the-shelf electronics and no support vessel on station bring underwater data within reach of far more operators and labs.</p>
+          </article>
+          <article class="card reveal">
+            <div class="ic"><svg viewBox="0 0 24 24"><circle cx="5" cy="7" r="2"/><circle cx="19" cy="7" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 7h10M6 9l5 7.5M18 9l-5 7.5"/></svg></div>
+            <h3>Swarm</h3>
+            <p>Many small vehicles and shore nodes working together: wider coverage, built-in redundancy, and missions no single vehicle could run.</p>
+          </article>
+        </div>
+
+        <div class="assets reveal">
+          <span>Subsea power &amp; data cables</span><span>Pipelines</span><span>Offshore wind foundations</span><span>Ports &amp; harbours</span><span>Ocean &amp; environmental research</span><span>Marine robotics R&amp;D</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="section">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">The stack</p>
+          <h2>AUV1: modular hardware, open software.</h2>
+          <p class="sub">A slender, sectioned vehicle built around independently sealed canisters on a shared chassis, so any section can be opened or swapped without touching the rest. It's designed to evolve rather than be rebuilt.</p>
+        </div>
+
+        <figure class="render reveal">
+          <img src="assets/img/cad-side.png" alt="CAD render of AUV1 showing internal canisters, fins and propulsor" loading="lazy">
+        </figure>
+
+        <div class="specs reveal">
+          <div><dt>Configuration</dt><dd>Torpedo body, sectioned pressure hull on a common chassis</dd></div>
+          <div><dt>Propulsion</dt><dd>Shrouded main propulsor plus lateral bow tunnel thruster</dd></div>
+          <div><dt>Control surfaces</dt><dd>Four independent stern fins, cruciform layout</dd></div>
+          <div><dt>Depth</dt><dd>Pitch-and-drive; buoyancy engine planned for static hold</dd></div>
+          <div><dt>Sensing</dt><dd>Depth, inertial, leak and environmental probes. DVL, acoustic positioning and imaging next</dd></div>
+          <div><dt>Comms &amp; power</dt><dd>Fibre-optic tether; onboard 21700 lithium-ion pack</dd></div>
+        </div>
+
+        <div class="layers">
+          <article class="layer reveal">
+            <img src="assets/img/layout-topdown.jpg" alt="AUV1 laid out: hull sections, electronics tray and battery" loading="lazy">
+            <div>
+              <p class="tag">Hardware</p>
+              <h3>Sealed where it matters</h3>
+              <p>Electronics live only in sealed canisters inside a free-flooded printed structure. The main aluminium canister doubles as a heat sink for the motor controllers.</p>
+            </div>
+          </article>
+          <article class="layer reveal">
+            <img src="assets/img/bench-2.jpg" alt="Fin servos under closed-loop control on the bench" loading="lazy">
+            <div>
+              <p class="tag">Control</p>
+              <h3>Our own mixer, our own loops</h3>
+              <p>A flight controller handles sensors, arming, telemetry and failsafes; a companion computer runs the mission. Fin mixing, PID loops and the depth-to-pitch cascade are protocol-free, so they can be unit-tested without hardware.</p>
+            </div>
+          </article>
+          <article class="layer reveal">
+            <img src="assets/img/simulator.jpg" alt="AUV1 pool simulator showing true track against dead-reckoned estimate" loading="lazy">
+            <div>
+              <p class="tag">Simulation</p>
+              <h3>A six-degree-of-freedom twin</h3>
+              <p>Our own dynamics model has added mass, quadratic drag, fin lift, thruster lag and realistic sensor noise. It runs through the same interface as the real vehicle, so a mission script runs unchanged in simulation or in the water.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOW -->
+    <section id="now" class="section deep">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="kicker">What we're working on now</p>
+          <h2>Design done. Hardware in build. Next: water.</h2>
+          <p class="sub">Hull modules are printed, the first canister is assembled with its dome endcap and seals, and power and control electronics are under test on the bench.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="g-wide reveal"><img src="assets/img/stall-team.jpg" alt="The team with AUV1 opened up to show its internals" loading="lazy"><figcaption>AUV1 internals: power distribution and control electronics</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/build-hull.jpg" alt="First hull section with dome endcap" loading="lazy"><figcaption>First hull section, dome endcap and O-ring seals</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/build-print.jpg" alt="Printed hull modules" loading="lazy"><figcaption>Hull modules straight off the printer</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/build-electronics.jpg" alt="Electronics integration on the bench" loading="lazy"><figcaption>Electronics integration and power validation</figcaption></figure>
+          <figure class="reveal"><img src="assets/img/build-parts.jpg" alt="Components received and logged" loading="lazy"><figcaption>Components received and logged</figcaption></figure>
+        </div>
+
+        <div class="next reveal">
+          <h3>First wet trials</h3>
+          <p>Float and ballast trim, seal and pressure verification, then measuring the hydrodynamic coefficients our simulator currently estimates: drag from straight-line runs, added mass and damping from free-decay tests, fin lift from step inputs.</p>
+        </div>
+
+        <ol class="roadmap reveal">
+          <li class="done"><span class="when">2026</span><strong>Foundation</strong><span>Team formed, design goals set, funding secured</span></li>
+          <li class="done"><span class="when">2026</span><strong>Design &amp; simulation</strong><span>CAD, schematics, software stack and 6-DOF simulator</span></li>
+          <li class="active"><span class="when">Jun 26 – Feb 27</span><strong>Prototype build</strong><span>Hull fabrication, electronics, first tethered control</span></li>
+          <li><span class="when">Nov 26 – Apr 27</span><strong>Testing &amp; tuning</strong><span>Wet trials, hydrodynamic characterisation, initial autonomy</span></li>
+          <li><span class="when">Apr 27 →</span><strong>Full autonomy</strong><span>Untethered navigation; RoboSub and SAUVC</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PARTNERS -->
+    <section id="partners" class="section">
+      <div class="wrap">
+        <div class="head center reveal">
+          <p class="kicker">Partnerships</p>
+          <h2>Backed by people who know the water.</h2>
+        </div>
+        <div class="partners">
+          <a class="partner reveal" href="https://www.imperial.ac.uk" target="_blank" rel="noopener">
+            <div class="logo"><img src="assets/logos/imperial.png" alt="Imperial College London"></div>
+            <p>Imperial College London</p><span>Partnership</span>
+          </a>
+          <a class="partner reveal" href="https://oshen.co" target="_blank" rel="noopener">
+            <div class="logo"><img src="assets/logos/oshen.png" alt="Oshen"></div>
+            <p>Oshen</p><span>Partnership</span>
+          </a>
+          <a class="partner reveal" href="https://www.rs-online.com" target="_blank" rel="noopener">
+            <div class="logo"><img class="square" src="assets/logos/rs.png" alt="RS"></div>
+            <p>RS</p><span>Partnership</span>
+          </a>
+          <a class="partner reveal" href="https://www.safetytechaccelerator.org" target="_blank" rel="noopener">
+            <div class="logo"><img class="square" src="assets/logos/safetytech.png" alt="Safetytech Accelerator"></div>
+            <p>Safetytech Accelerator</p><span>Partnership</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="cta">
+      <div class="wrap cta-inner reveal">
+        <h2>Let's build something together.</h2>
+        <p>Operators, industry partners and engineers: we'd love to talk. Our software and simulator are public, so feel free to look before you reach out.</p>
+        <div class="actions">
+          <button class="btn" id="email-btn" type="button" aria-expanded="false" aria-controls="email-menu">Email the team</button>
+          <a class="btn btn-ghost" href="https://github.com/ICAUV/auv1-software">github.com/ICAUV ↗</a>
+        </div>
+        <div class="email-menu" id="email-menu" hidden>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jia.tsen23@imperial.ac.uk,charles.hung24@imperial.ac.uk&amp;su=Hello%20ICAUV" target="_blank" rel="noopener">Open in Gmail</a>
+          <a href="https://outlook.office.com/mail/deeplink/compose?to=jia.tsen23@imperial.ac.uk;charles.hung24@imperial.ac.uk&amp;subject=Hello%20ICAUV" target="_blank" rel="noopener">Open in Outlook</a>
+          <a href="mailto:jia.tsen23@imperial.ac.uk,charles.hung24@imperial.ac.uk?subject=Hello%20ICAUV">Open mail app</a>
+          <button type="button" id="email-copy">Copy email addresses</button>
+        </div>
+        <div class="people">
+          <div><strong>Nicholas Tsen</strong><span>Co-founder</span><a href="mailto:jia.tsen23@imperial.ac.uk">jia.tsen23@imperial.ac.uk</a></div>
+          <div><strong>Charles Hung</strong><span>Co-founder · Head Engineer</span><a href="mailto:charles.hung24@imperial.ac.uk">charles.hung24@imperial.ac.uk</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot">
+      <span>© <span id="year">2026</span> ICAUV · London, UK</span>
+      <img src="assets/logos/imperial-white.png" alt="Imperial College London">
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const nav = document.getElementById('nav');
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+    onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('anim');
+      const io = new IntersectionObserver(es => es.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      }), { rootMargin: '0px 0px -8% 0px' });
+      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    }
+    const emailBtn = document.getElementById('email-btn');
+    const emailMenu = document.getElementById('email-menu');
+    emailBtn.addEventListener('click', () => {
+      emailMenu.hidden = !emailMenu.hidden;
+      emailBtn.setAttribute('aria-expanded', String(!emailMenu.hidden));
+    });
+    const copyBtn = document.getElementById('email-copy');
+    copyBtn.addEventListener('click', async () => {
+      const text = 'jia.tsen23@imperial.ac.uk, charles.hung24@imperial.ac.uk';
+      try { await navigator.clipboard.writeText(text); copyBtn.textContent = 'Copied!'; }
+      catch { copyBtn.textContent = text; }
+      setTimeout(() => { copyBtn.textContent = 'Copy email addresses'; }, 2500);
+    });
+  </script>
+  <script src="swarm.js" defer></script>
+</body>
+</html>
